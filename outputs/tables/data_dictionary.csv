@@ -1,0 +1,35 @@
+Feature,Data_Type,Description,Missing_Values,Purpose
+ID,int64,Customer identification number,0,Identifier only
+Year_Birth,int64,Customer birth year,0,Profile only
+Education,str,Customer education level,0,Profile only
+Marital_Status,str,Customer marital status,0,Profile only
+Income,float64,Customer annual household income,0,Clustering
+Kidhome,int64,Number of young children in household,0,Profile only
+Teenhome,int64,Number of teenagers in household,0,Profile only
+Dt_Customer,datetime64[us],Date customer enrolled,0,Profile only
+Recency,int64,Days since last purchase,0,Clustering
+MntWines,int64,Amount spent on wine products,0,Profile only
+MntFruits,int64,Amount spent on fruit products,0,Profile only
+MntMeatProducts,int64,Amount spent on meat products,0,Profile only
+MntFishProducts,int64,Amount spent on fish products,0,Profile only
+MntSweetProducts,int64,Amount spent on sweet products,0,Profile only
+MntGoldProds,int64,Amount spent on gold products,0,Profile only
+NumDealsPurchases,int64,Purchases made using discounts,0,Profile only
+NumWebPurchases,int64,Purchases through website,0,Clustering
+NumCatalogPurchases,int64,Purchases through catalogue,0,Clustering
+NumStorePurchases,int64,Purchases through physical stores,0,Clustering
+NumWebVisitsMonth,int64,Website visits during last month,0,Profile only
+AcceptedCmp3,int64,Accepted campaign 3,0,Profile only
+AcceptedCmp4,int64,Accepted campaign 4,0,Profile only
+AcceptedCmp5,int64,Accepted campaign 5,0,Profile only
+AcceptedCmp1,int64,Accepted campaign 1,0,Profile only
+AcceptedCmp2,int64,Accepted campaign 2,0,Profile only
+Complain,int64,Customer complaint indicator,0,Profile only
+Z_CostContact,int64,Contact cost constant,0,Profile only
+Z_Revenue,int64,Revenue constant,0,Profile only
+Response,int64,Accepted the latest campaign,0,Profile only
+Income_Outlier_Flag,bool,Potential income outlier indicator,0,Audit only
+Income_Imputed,bool,Income was missing or flagged and imputed,0,Audit only
+Total_Spending,int64,Combined spending across six product categories,0,Clustering
+Total_Purchases,int64,Combined purchases across three channels,0,Profile only
+Total_Children,int64,Combined number of children and teenagers,0,Profile only

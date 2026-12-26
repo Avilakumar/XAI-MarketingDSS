@@ -1,0 +1,11 @@
+Metric,Value
+Original rows,2240
+Original columns,29
+Missing income before cleaning,24
+Suspicious income records investigated,1
+Potential IQR income outliers,8
+Income values imputed,25
+Duplicate rows,0
+Duplicate customer IDs,0
+Rows retained,2240
+Missing income after cleaning,0
