@@ -1,0 +1,4 @@
+Cluster,customers,Income_mean,Income_median,Total_Spending_mean,Total_Spending_median,Recency_mean,Recency_median,NumWebPurchases_mean,NumWebPurchases_median,NumStorePurchases_mean,NumStorePurchases_median,NumCatalogPurchases_mean,NumCatalogPurchases_median
+0,1022,34146.01,34416.5,94.28,63.0,49.51,49.0,2.03,2.0,3.19,3.0,0.54,0.0
+1,588,75783.3,75785.5,1431.11,1395.5,51.58,54.5,5.22,5.0,8.64,9.0,6.41,6.0
+2,630,58617.26,58284.0,665.3,625.5,46.16,46.0,6.36,6.0,7.36,7.0,2.6,2.0
