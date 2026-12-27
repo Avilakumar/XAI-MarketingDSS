@@ -129,7 +129,24 @@ Detailed documentation: `docs/data_preprocessing_and_eda.md`
 
 ### 3. Explainable AI & Decision Support — Manideep
 
-*To be completed by the responsible team member.*
+- Named the segments from the saved K-Means centroids.
+- Explained each customer's assignment with exact per-feature distance contributions.
+- Built a segment ranking with adjustable weights for four marketing objectives.
+- Added recommendations with evidence and limitations, plus sensitivity and demographic checks.
+
+```bash
+python -m src.explainability
+python -m src.decision_engine
+python -m pytest tests
+```
+
+**Key outputs:**
+- `src/explainability.py`, `src/decision_engine.py`
+- `notebooks/04_Explainable_AI.ipynb`
+- `outputs/tables/segment_explanations.csv`
+- `outputs/tables/segment_recommendations.csv`
+
+Detailed documentation: `docs/explainable_ai_and_decision_support.md`
 
 ### 4. Dashboard Development & Integration — Bhavishya
 

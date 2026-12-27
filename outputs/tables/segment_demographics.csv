@@ -1,0 +1,4 @@
+Cluster,Segment,Customers,Median_Birth_Year,Pct_With_Children,Pct_Living_With_Partner,Pct_Postgraduate,Pct_Basic_Education,Pct_Income_Imputed
+0,"Low-spend, infrequent",1022,1972.0,87.6,64.9,45.8,5.2,1.4
+1,"High-value, catalogue-leaning",588,1968.0,31.6,62.6,47.4,0.0,0.5
+2,"Mid-value, web-leaning",630,1967.0,82.7,65.6,49.5,0.2,1.3

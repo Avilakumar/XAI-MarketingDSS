@@ -1,0 +1,13 @@
+Objective,Cluster,Segment,Default_Score,Default_Rank,Rank_With_MinMax_Scaling,Top_Rank_Share_Random_Weights
+balanced,0,"Low-spend, infrequent",34.4,3,3,0.0
+balanced,1,"High-value, catalogue-leaning",69.8,1,1,0.987
+balanced,2,"Mid-value, web-leaning",56.8,2,2,0.013
+retention,0,"Low-spend, infrequent",30.1,3,3,0.0
+retention,1,"High-value, catalogue-leaning",74.8,1,1,0.987
+retention,2,"Mid-value, web-leaning",59.2,2,2,0.013
+increase_frequency,0,"Low-spend, infrequent",54.9,1,1,0.351
+increase_frequency,1,"High-value, catalogue-leaning",46.2,2,3,0.625
+increase_frequency,2,"Mid-value, web-leaning",45.6,3,2,0.024
+re_engagement,0,"Low-spend, infrequent",38.0,3,3,0.0
+re_engagement,1,"High-value, catalogue-leaning",67.0,1,1,1.0
+re_engagement,2,"Mid-value, web-leaning",53.5,2,2,0.0
