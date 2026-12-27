@@ -1,0 +1,18 @@
+{
+  "features": [
+    "Income",
+    "Total_Spending",
+    "Recency",
+    "NumWebPurchases",
+    "NumStorePurchases",
+    "NumCatalogPurchases"
+  ],
+  "k": 3,
+  "seed": 42,
+  "n_init": 20,
+  "preprocessing": [
+    "StandardScaler"
+  ],
+  "training_rows": 2240,
+  "sklearn_version": "1.6.1"
+}
