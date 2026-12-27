@@ -102,7 +102,30 @@ Detailed documentation: `docs/data_preprocessing_and_eda.md`
 
 ### 2. Machine Learning & Evaluation — Parvathy
 
-*To be completed by the responsible team member.*
+- Built a K-Means model to segment 2,240 customers by purchasing behaviour.
+- Used six features: Income, Total_Spending, Recency, NumWebPurchases, NumStorePurchases and NumCatalogPurchases.
+- Standardised the features with StandardScaler.
+- Compared k = 2 to 10 using inertia, Silhouette, Davies-Bouldin, Calinski-Harabasz, cluster size and stability.
+- Selected k = 3. Although k = 2 scored better on the quality metrics, k = 3 remains stable and adds a middle group for marketing.
+
+| Cluster | Customers | Average income | Average spending | Description |
+|---|---|---|---|---|
+| 0 | 1,022 | 34,146 | 94 | Low spending |
+| 1 | 588 | 75,783 | 1,431 | High spending |
+| 2 | 630 | 58,617 | 665 | Medium spending |
+
+**Results for k = 3:** Silhouette 0.308, Davies-Bouldin 1.522, Calinski-Harabasz 1289.10, mean stability (ARI) 0.975.
+
+**Limitations:** The clusters are only moderately separated, and recency is similar in all three.
+
+**Key outputs:**
+
+- `notebooks/03_Customer_Segmentation.ipynb`
+- `src/segmentation.py` and `src/evaluation.py`
+- `models/clustering_pipeline.pkl` and `models/model_metadata.json`
+- `data/processed/customers_segmented.csv`
+- `outputs/tables/model_evaluation.csv` and `cluster_profiles.csv`
+- `outputs/figures/` (elbow, silhouette, PCA and cluster size charts)
 
 ### 3. Explainable AI & Decision Support — Manideep
 
