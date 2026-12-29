@@ -148,10 +148,9 @@ python -m pytest tests
 
 Detailed documentation: `docs/explainable_ai_and_decision_support.md`
 
-### 4. Dashboard Development & Integration — Bhavishya
-
 
 ## 4. Dashboard Development & Integration — Bhavishya Gottipati
+Streamlit weblink- https://explainable-ai-dss-jj5gvnscdizk7hqy6qgrnn.streamlit.app/
 
 Developed an interactive Streamlit-based Marketing Decision Support System that integrates customer preprocessing, K-Means clustering, Explainable AI (XAI), and marketing recommendation logic into a unified application.
 
