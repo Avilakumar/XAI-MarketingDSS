@@ -150,7 +150,100 @@ Detailed documentation: `docs/explainable_ai_and_decision_support.md`
 
 ### 4. Dashboard Development & Integration — Bhavishya
 
-*To be completed by the responsible team member.*
+
+## 4. Dashboard Development & Integration — Bhavishya Gottipati
+
+Developed an interactive Streamlit-based Marketing Decision Support System that integrates customer preprocessing, K-Means clustering, Explainable AI (XAI), and marketing recommendation logic into a unified application.
+
+The dashboard uses the actual processed dataset of 2,240 customers, classified into three customer segments using a trained K-Means model.
+
+### Customer Segmentation Results
+
+| Cluster | Customer Segment | Customer Count |
+|---------|------------------|----------------|
+| 0 | Low-spend, infrequent | 1,022 |
+| 1 | High-value, catalogue-leaning | 588 |
+| 2 | Mid-value, web-leaning | 630 |
+| **Total** | | **2,240** |
+
+### Dashboard Features
+
+- **Executive Overview:** Displays customer KPIs, spending patterns, purchasing behaviour, campaign response rates, shopping channels, and segment distribution.
+
+- **Customer Segments:** Provides interactive cluster profiles, customer group comparisons, purchasing patterns, and PCA visualization.
+
+- **Customer Explorer:** Enables customer-level analysis using unique customer IDs and compares individual behaviour with segment averages.
+
+- **Explainable AI:** Displays global segment explanations, individual feature contributions, cluster assignment evidence, and nearest alternative clusters.
+
+- **Marketing Decisions:** Provides interactive segment ranking using adjustable criteria weights for campaign acceptance, spending, purchase frequency, and recency. Supports marketing recommendations, managerial decisions, and decision export.
+
+- **Model Evaluation:** Displays elbow analysis, silhouette scores, clustering stability, cluster sizes, and model prediction validation.
+
+### Key Contributions
+
+- Developed the complete six-page interactive Streamlit dashboard.
+- Integrated the processed customer dataset with the trained K-Means clustering pipeline.
+- Connected Explainable AI and marketing decision engine modules.
+- Implemented interactive charts and data visualizations using Plotly.
+- Developed customer search and segment comparison functionality.
+- Implemented adjustable marketing criteria weights and segment prioritization.
+- Added marketing recommendations with supporting evidence and limitations.
+- Implemented customer ID validation, feature-order verification, and error handling.
+- Developed automated integration tests and system architecture documentation.
+- Incorporated responsible AI principles and human decision-making control.
+
+### Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Plotly
+- Scikit-learn
+- Joblib
+- Pytest
+- Git and GitHub
+
+### Files Contributed
+
+| File | Description |
+|------|-------------|
+| `app.py` | Main Streamlit dashboard application |
+| `dashboard/integration.py` | Data, model, XAI, and decision engine integration |
+| `dashboard/__init__.py` | Dashboard package initialization |
+| `tests/test_app_integration.py` | Automated integration tests |
+| `requirements-dashboard.txt` | Dashboard dependencies |
+| `.streamlit/config.toml` | Dashboard theme and configuration |
+| `README_DASHBOARD.md` | Dashboard documentation |
+| `docs/DASHBOARD_HANDOFF.md` | Team integration documentation |
+| `docs/DASHBOARD_REPORT.md` | Dashboard development report |
+| `docs/dashboard_architecture.png` | System architecture diagram |
+
+### Run the Dashboard
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements-dashboard.txt
+```
+
+Launch the Streamlit application:
+
+```bash
+python -m streamlit run app.py
+```
+
+Run the integration tests:
+
+```bash
+python -m pytest -q
+```
+
+### Outcome
+
+The dashboard transforms customer segmentation results into transparent, interpretable, and actionable marketing recommendations. It enables marketing managers to explore customer behaviour, understand model assignments, compare customer segments, and make informed decisions while retaining human control over the final marketing strategy.
+
 
 ## ⚙️ Installation & Setup
 
